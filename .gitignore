@@ -1,0 +1,7 @@
+server
+client
+*.o
+*.dSYM/
+*.out
+.DS_Store
+
